@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>悲傷輔導・從階段到流動｜19 頁複習站</title>
+<meta name="description" content="悲傷輔導與創傷：理論框架、心智圖、個案概念化、北護考古題複習的互動式簡報">
+<style>
+:root{
+  --bg:#f6f1e7; --card:#fff; --ink:#2b2a27; --muted:#6f6a5f; --line:#e4dccb;
+  --brand:#2f5d50; --brand2:#4d8a78; --soft:#e5efe9; --warm:#b8793a; --warmsoft:#f7ead8;
+  --rose:#a8505a; --rosesoft:#f6e3e5; --blue:#3f6c8f; --bluesoft:#e2edf5;
+  --shadow:0 6px 24px rgba(60,50,30,.08);
+}
+:root[data-theme="dark"]{
+  --bg:#171b19; --card:#222926; --ink:#ece8de; --muted:#a39e91; --line:#38413d;
+  --brand:#7cc2ad; --brand2:#5aa28d; --soft:#23332d; --warm:#e2a366; --warmsoft:#3a2f22;
+  --rose:#e08c96; --rosesoft:#3b2528; --blue:#8fb9da; --bluesoft:#223140; --shadow:0 6px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.7;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+.app{display:grid;grid-template-columns:230px 1fr;grid-template-rows:auto 1fr auto;height:100dvh}
+.top{grid-column:1/3;display:flex;align-items:center;gap:12px;padding:9px 18px;background:var(--card);border-bottom:1px solid var(--line)}
+.top h1{font-size:15px;margin:0;color:var(--brand);letter-spacing:.05em;white-space:nowrap}
+.top .sec{flex:1;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.icon{padding:4px 10px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--muted)}
+#menuBtn{display:none}
+.rail{grid-row:2/4;overflow-y:auto;padding:12px 10px;background:var(--card);border-right:1px solid var(--line)}
+.rail .act{font-size:11.5px;letter-spacing:.14em;color:var(--warm);font-weight:700;margin:12px 6px 4px}
+.rail button{display:flex;gap:8px;width:100%;text-align:left;padding:5px 8px;border-radius:8px;font-size:13.5px;color:var(--muted)}
+.rail button b{width:20px;font-variant-numeric:tabular-nums;color:var(--brand2)}
+.rail button:hover{background:var(--soft)}
+.rail button.on{background:var(--brand);color:#fff} .rail button.on b{color:#fff}
+.stage{position:relative;overflow:hidden;padding:16px 18px}
+.slide{position:absolute;inset:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:26px 34px;overflow-y:auto;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s}
+.slide.on{opacity:1;pointer-events:auto;transform:none}
+.slide h2{font-size:27px;margin:0 0 2px;color:var(--brand);line-height:1.35}
+.kicker{font-size:12.5px;letter-spacing:.14em;color:var(--warm);font-weight:700}
+.lead{color:var(--muted);margin:2px 0 16px;font-size:15.5px}
+.grid{display:grid;gap:14px} .g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 16px}
+.box h3{margin:0 0 5px;font-size:16px;color:var(--brand)} .box p,.box ul{margin:4px 0;font-size:14.5px} .box ul{padding-left:20px}
+.box.teal{background:var(--soft);border-color:transparent}
+.box.warm{background:var(--warmsoft);border-color:transparent} .box.warm h3{color:var(--warm)}
+.box.rose{background:var(--rosesoft);border-color:transparent} .box.rose h3{color:var(--rose)}
+.box.blue{background:var(--bluesoft);border-color:transparent} .box.blue h3{color:var(--blue)}
+.tag{display:inline-block;font-size:11.5px;padding:1px 9px;border-radius:99px;margin-right:4px;font-weight:700;vertical-align:middle}
+.t-book{background:var(--soft);color:var(--brand)} .t-ext{background:var(--warmsoft);color:var(--warm)} .t-me{background:var(--bluesoft);color:var(--blue)} .t-exam{background:var(--rosesoft);color:var(--rose)}
+.src{font-size:12px;color:var(--muted);margin-top:14px}
+.quote{border-left:4px solid var(--brand2);padding:6px 14px;margin:10px 0;background:var(--soft);border-radius:0 10px 10px 0;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top} th{background:var(--soft);color:var(--brand)}
+.btn{background:var(--soft);color:var(--brand);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:600;border:1px solid transparent}
+.btn:hover{border-color:var(--brand2)} .btn.on{background:var(--brand);color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.panel{display:none} .panel.on{display:block}
+.closeX{position:absolute;top:28px;right:36px;z-index:5;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--brand);font-size:20px;line-height:1;border:1px solid var(--line);display:none}
+.closeX:hover{background:var(--brand);color:#fff}
+.closeX.show{display:block}
+.nav{grid-column:2;display:flex;justify-content:space-between;align-items:center;padding:8px 18px 12px}
+.nav .bar{flex:1;height:5px;background:var(--line);border-radius:9px;margin:0 16px;overflow:hidden} .nav .bar i{display:block;height:100%;background:var(--brand2);width:0;transition:width .3s}
+.nav button{padding:7px 18px;border-radius:99px;background:var(--brand);color:#fff;font-weight:600;font-size:14px}
+.nav button:disabled{opacity:.3;cursor:default}
+.big{font-size:50px;line-height:1.15;margin:0;color:var(--brand);font-weight:800}
+.cover{display:flex;flex-direction:column;justify-content:center;min-height:100%}
+.cover .sub{font-size:19px;color:var(--muted);margin:10px 0 20px}
+.pill{display:inline-block;padding:3px 12px;border-radius:99px;background:var(--soft);color:var(--brand);font-size:13px;margin:0 6px 6px 0}
+/* bars */
+.bars .row{display:grid;grid-template-columns:90px 1fr 40px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.bars .track{background:var(--line);border-radius:9px;height:18px;overflow:hidden} .bars .fill{height:100%;background:var(--brand2);border-radius:9px;width:0;transition:width .8s}
+.bars .row.hi .fill{background:var(--warm)} .bars .row.hi{font-weight:700;color:var(--warm)}
+/* mindmap */
+#mm{width:100%;height:520px;background:var(--bg);border:1px solid var(--line);border-radius:14px}
+#mm text{font-size:13px;fill:var(--ink);pointer-events:none} #mm g.n{cursor:pointer} #mm g.n:hover rect{stroke-width:3}
+/* stepper */
+.steps{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.steps button{flex:1;min-width:110px;padding:9px 6px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--muted)}
+.steps button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+/* emdr */
+.eye{position:relative;height:56px;background:var(--bg);border:1px solid var(--line);border-radius:28px;overflow:hidden;margin:8px 0 14px}
+.eye i{position:absolute;top:14px;left:6px;width:28px;height:28px;border-radius:50%;background:var(--warm);animation:sweep 1.4s ease-in-out infinite alternate}
+@keyframes sweep{to{left:calc(100% - 34px)}}
+/* cards */
+.fc{perspective:900px;height:210px;cursor:pointer}
+.fc .in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flip .in{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:18px 22px;overflow-y:auto}
+.fc .f{background:var(--soft);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:20px;font-weight:700;color:var(--brand)}
+.fc .b{background:var(--warmsoft);transform:rotateY(180deg);font-size:14.5px}
+.md p{margin:4px 0} .md ul,.md ol{margin:4px 0;padding-left:22px} .md h4{margin:10px 0 3px;color:var(--brand);font-size:15px}
+details.q{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:var(--bg)}
+details.q summary{padding:10px 14px;cursor:pointer;font-weight:600;font-size:14.5px}
+details.q .body{padding:2px 16px 12px;font-size:14.5px}
+.opt{display:block;width:100%;text-align:left;padding:8px 12px;margin:5px 0;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:14.5px}
+.opt.ok{background:var(--soft);border-color:var(--brand2)} .opt.no{background:var(--rosesoft);border-color:var(--rose)}
+.note{font-size:13px;color:var(--muted);background:var(--warmsoft);border-radius:10px;padding:7px 12px;margin:8px 0}
+@media(max-width:860px){
+  .app{grid-template-columns:1fr} .rail{position:fixed;z-index:9;left:0;top:44px;bottom:0;width:240px;transform:translateX(-100%);transition:.25s;box-shadow:var(--shadow)} .rail.open{transform:none}
+  #menuBtn{display:block} .nav{grid-column:1} .top{grid-column:1} .rail{grid-row:auto}
+  .g2,.g3,.g4{grid-template-columns:1fr} .slide{padding:18px 16px;inset:8px} .stage{padding:8px} .big{font-size:34px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <button id="menuBtn" class="icon">目錄</button>
+    <h1>悲傷輔導・從階段到流動</h1><div class="sec" id="secName"></div>
+    <button class="icon" id="themeBtn">深色</button>
+  </header>
+  <aside class="rail" id="rail"></aside>
+  <main class="stage" id="stage">
+<button class="closeX" id="closeX" title="回到心智圖" aria-label="回到心智圖">×</button>
+
+<!-- 1 封面 -->
+<section class="slide" data-title="封面" data-act="">
+  <div class="cover">
+    <div class="kicker">GRIEF COUNSELING 19 頁複習站</div>
+    <p class="big">悲傷輔導<br>從「階段」到「流動」</p>
+    <p class="sub"></p>
+    <div>
+      <span class="pill">第一幕 舊典範：階段與任務</span><span class="pill">第二幕 新典範：連結與意義</span><span class="pill">第三幕 創傷</span><span class="pill">第四幕 實戰</span>
+    </div>
+    <div class="note" style="max-width:640px">資料來源：教育家文教機構 樊蓉老師編授〈第十六章 悲傷輔導〉p.279–288、其他理論的網路補充資料。</div>
+  </div>
+</section>
+
+<!-- 2 考情地圖 -->
+<section class="slide" data-title="考情地圖" data-act="第一幕">
+  <div class="kicker">EXAM MAP</div><h2>北護是這章的出題大戶</h2>
+  <p class="lead">講義收錄 33 題（名詞 18、選擇 2、簡答申論 13），依學校統計出題次數。EMDR 名詞被兩校各考一次，故合計 34 筆。</p>
+  <div class="grid g2">
+    <div class="bars" id="schoolBars"></div>
+    <div>
+      <div class="box warm"><h3>我讀到的三個訊號</h3>
+        <ul>
+          <li><b>北護 112 一年四題名詞</b>：意義重建、繼續連結、雙軌擺盪、團體遺族，全是現代悲傷理論。<span class="tag t-exam">考點</span></li>
+          <li><b>北護 109–110 的申論偏「為什麼」</b>：同理與臨在、悲傷輔導與創傷諮商的異同，都要你寫反思批判，不是背定義。</li>
+          <li><b>北護 110、113</b>：resilience zone、exhaustion funnel、dual awareness，是創傷與復原的當代語彙。</li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 心智圖 -->
+<section class="slide" data-title="總心智圖" data-act="第一幕">
+  <div class="kicker">MIND MAP</div><h2>一張圖看完全章</h2>
+  <p class="lead">點分支展開，點小節點跳到該頁。</p>
+  <svg id="mm" viewBox="0 0 900 520" role="img" aria-label="悲傷輔導心智圖"></svg>
+</section>
+
+<!-- 4 悲傷 vs 憂鬱 -->
+<section class="slide" data-title="悲傷不是病" data-act="第一幕">
+  <div class="kicker">GRIEF ≠ DEPRESSION</div><h2>先分清楚：悲傷是正常反應</h2>
+  <p class="lead">輔導的前提是承認悲傷本身不是疾病。<span class="tag t-exam">考點</span>高醫 110 選擇題：grief 與 major depressive disorder 的比較，答案是「以上皆是」。</p>
+  <table>
+    <tr><th></th><th>悲傷 grief</th><th>重度憂鬱 MDD</th></tr>
+    <tr><td>核心情緒</td><td>空虛、失落感，呈一陣一陣的浪潮</td><td>持續低落、缺乏愉悅感</td></tr>
+    <tr><td>自尊</td><td>通常不受影響</td><td>常有無價值感與自責</td></tr>
+    <tr><td>與逝者的連結</td><td>思念、想談逝者</td><td>與特定對象無關，泛化到所有事物</td></tr>
+    <tr><td>能否並存</td><td colspan="2">可以同時發生，此時要評估是否轉介（對應十大原則第 10 條）</td></tr>
+  </table>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="box teal"><h3>書內：悲傷的四個層面 <span class="tag t-book">書內</span></h3><p><b>情感</b>：悲傷、憤怒、罪惡感、焦慮、憂鬱<br><b>認知</b>：否認、困惑<br><b>行為</b>：焦躁、注意力不集中、退縮、哭泣<br><b>生理</b>：失眠、呼吸與腸胃困擾<br>（緬甸個案答一）</p></div>
+    <div class="box blue"><h3>觀點 <span class="tag t-me">觀點</span></h3><p>表格是考試用的分界線，臨床上是光譜。與其問「是不是病」，不如問「悲傷有沒有卡住」：功能、時間、強度三個尺規，比單一診斷標籤有用。</p></div>
+  </div>
+  <div class="src">書外補充的比較表為通識整理，非講義原文。</div>
+</section>
+
+<!-- 5 Kübler-Ross -->
+<section class="slide" data-title="Kübler-Ross 五階段" data-act="第一幕・舊典範">
+  <div class="kicker">STAGES</div><h2>Kübler-Ross 哀傷五階段</h2>
+  <p class="lead">點選階段，看書內例句與輔導員該做什麼。</p>
+  <div class="steps" id="krTabs"></div><div id="krPanel"></div>
+  <div class="box rose" style="margin-top:12px"><h3>批判反思（北護愛考）<span class="tag t-exam">考點</span></h3><p>Kübler-Ross 原本描述的是臨終病人面對自己的死亡，後來被移用到喪親者身上。階段不是線性，也不是人人都經歷，把它當地圖，別當時間表。</p></div>
+</section>
+
+<!-- 6 Faulkner -->
+<section class="slide" data-title="成熟的死亡概念" data-act="第一幕・舊典範">
+  <div class="kicker">MATURE DEATH CONCEPT</div><h2>Faulkner：何謂「成熟的」死亡概念</h2>
+  <p class="lead">輔導之前先確認：當事人理解的死亡是哪一種。對兒童尤其重要。</p>
+  <div class="grid g4">
+    <div class="box teal"><h3>不可逆</h3><p>永久、最後、無法回復，死去的人不可能活回來。</p></div>
+    <div class="box teal"><h3>普遍</h3><p>所有生物與人都會死，包括我自己。</p></div>
+    <div class="box teal"><h3>因果</h3><p>有內在原因（重病）與外在原因（車禍）。</p></div>
+    <div class="box teal"><h3>功能停止</h3><p>身體功能都會停止。</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="box warm"><h3>對應到諮商現場 <span class="tag t-me">觀點</span></h3><p>書上第 8 頁的技巧「喚引的語彙」說「你的兒子死了」而不說「睡了」，其實就是在補第一個要素：不可逆。委婉語會讓孩子把睡覺和死亡搞混。</p></div>
+    <div class="box blue"><h3>怎麼記</h3><p>四個關鍵字：<b>逆、遍、因、停</b>。寫名詞解釋時各用一句話解釋，再補一個例子。</p></div>
+  </div>
+</section>
+
+<!-- 7 Worden -->
+<section class="slide" data-title="Worden 四任務" data-act="第一幕・舊典範">
+  <div class="kicker">TASKS</div><h2>Worden 哀傷四任務：從「經歷階段」到「完成任務」</h2>
+  <p class="lead">關鍵差異：階段是被動經過，任務是主動作為，所以輔導員有明確的著力點。</p>
+  <div class="steps" id="wdTabs"></div><div id="wdPanel"></div>
+  <div class="note"><span class="tag t-ext">書外補充</span>Worden 後來修訂第四任務為「在展開新生活的同時，找到與逝者之間持續的連結」，與第二幕的繼續連結觀點接軌。講義用的是 1991 版措辭。</div>
+</section>
+
+<!-- 8 十大原則 -->
+<section class="slide" data-title="十大原則" data-act="第一幕・舊典範">
+  <div class="kicker">10 PRINCIPLES</div><h2>十大原則，歸成三群就背得起來</h2>
+  <p class="lead">不要 1 到 10 硬背，先記三群的功能。</p>
+  <div class="grid g3">
+    <div class="box teal"><h3>A. 讓悲傷發生（1 到 5）</h3><ol style="margin:0;padding-left:20px;font-size:14.5px"><li>協助體認失落</li><li>界定並體驗情感</li><li>在失去逝者的情況下活下去</li><li>尋找失落的意義</li><li>將情感從逝者身上轉移</li></ol></div>
+    <div class="box warm"><h3>B. 常態化與時間（6 到 8）</h3><ol start="6" style="margin:0;padding-left:20px;font-size:14.5px"><li>給予充分時間悲傷</li><li>闡明「正常的」悲傷行為</li><li>允許個別差異（約 3 到 6 個月）</li></ol></div>
+    <div class="box rose"><h3>C. 把關（9 到 10）</h3><ol start="9" style="margin:0;padding-left:20px;font-size:14.5px"><li>檢查防衛及調適形態</li><li>界定病態行為並轉介</li></ol><p style="font-size:13px;color:var(--muted)">另有「提供持續支持」，講義 p.281 列為第八項。</p></div>
+  </div>
+  <div class="note">講義兩處版本略有出入：p.280 到 281 的十項含「提供持續支持」，緬甸個案答二的十項則含「尋找失落的意義」。考試時兩者都可寫，建議合併成 11 點的口訣，或以答二版為主。</div>
+  <div class="box blue" style="margin-top:8px"><h3>觀點 <span class="tag t-me">觀點</span></h3><p>A 群是「做」，B 群是「等」，C 群是「看」。新手諮商師最容易漏掉 B（急著處理）和 C（忘了評估），這也是申論題拉開分數的地方。</p></div>
+</section>
+
+<!-- 9 技術箱 -->
+<section class="slide" data-title="技術工具箱" data-act="第一幕・舊典範">
+  <div class="kicker">TECHNIQUES</div><h2>七項技術，各自對準一個任務</h2>
+  <p class="lead">點任務，看哪些技術最適用。<span class="tag t-book">書內</span>答二列舉的七項。</p>
+  <div class="tabs" id="techTabs"></div>
+  <div class="grid g3" id="techGrid"></div>
+</section>
+
+<!-- 10 現代理論一 -->
+<section class="slide" data-title="繼續連結與雙軌擺盪" data-act="第二幕・新典範">
+  <div class="kicker">NEW PARADIGM 1</div><h2>不是放下，是帶著連結活下去</h2>
+  <p class="lead"><span class="tag t-ext">書外補充</span><span class="tag t-exam">考點</span>北護 112 名詞題，各 6 分。</p>
+  <div class="grid g2">
+    <div class="box teal"><h3>繼續連結 continuing bonds</h3>
+      <p><b>主張</b>：健康的哀悼不必切斷與逝者的關係，而是把關係「轉型」，從面對面的相處變成內在的、象徵的連結。</p>
+      <p><b>學者</b>：Klass、Silverman、Nickman（1996）。</p>
+      <p><b>挑戰了誰</b>：Freud 的「哀悼與憂鬱」（需撤回力比多）與 Worden 舊版第四任務。</p>
+      <p><b>實務</b>：保留遺物、寫信、對逝者說話、過節時的儀式。</p></div>
+    <div class="box blue"><h3>雙軌擺盪 dual-process model</h3>
+      <p><b>主張</b>：喪親者在「失落導向」（沉浸悲傷、回憶、哭泣）與「復原導向」（處理生活變動、學新角色、暫時逃開悲傷）之間來回擺盪，兩邊都需要，擺盪本身就是適應。</p>
+      <p><b>學者</b>：Stroebe 與 Schut（1999）。</p>
+      <p><b>挑戰了誰</b>：「悲傷工作一定要面對、不可迴避」的假設。</p></div>
+  </div>
+  <div class="box warm" style="margin-top:12px"><h3>放在一起讀 <span class="tag t-me">觀點</span></h3><p>舊典範問「悲傷走到哪一步」，新典範問「這個人現在怎麼在悲傷與生活之間移動」。所以緬甸個案某天只想整理房子、不想談亡夫，不是否認，可能是正在復原導向那一端。</p></div>
+</section>
+
+<!-- 11 現代理論二 -->
+<section class="slide" data-title="意義重建與團體遺族" data-act="第二幕・新典範">
+  <div class="kicker">NEW PARADIGM 2</div><h2>悲傷是意義的崩塌，與重建</h2>
+  <p class="lead"><span class="tag t-ext">書外補充</span><span class="tag t-exam">考點</span>北護 112 名詞題。</p>
+  <div class="grid g2">
+    <div class="box teal"><h3>Neimeyer 意義重建悲傷治療</h3>
+      <p>核心：失落會打碎個人的「意義世界」（對自己、他人、世界的基本信念），悲傷的工作是重建這個意義架構。</p>
+      <p><b>三個歷程</b>（Neimeyer 常用的說法）：意義理解 sense-making、找到益處 benefit-finding、認同重建 identity change。</p>
+      <p><b>技術</b>：敘事重寫、寫信給逝者、生命回顧、重述死亡故事。</p>
+      <p style="font-size:13px;color:var(--muted)">年代與用語細節請對照原著，標【待補】。</p></div>
+    <div class="box blue"><h3>Zinner 團體遺族 group survivorship</h3>
+      <p>核心：災難與創傷事件中，倖存者形成一個「共同被這件事定義」的團體，彼此的悲傷與創傷互相共鳴。</p>
+      <p><b>實務</b>：團體諮商、社區支持、集體儀式。把個案放回「我們」之中，而不只是個人病理。</p>
+      <p style="font-size:13px;color:var(--muted)">學者年代與原始定義【待補】，作答時以概念描述為主，勿硬湊年份。</p></div>
+  </div>
+  <div class="box warm" style="margin-top:12px"><h3>連回緬甸地震案 <span class="tag t-me">觀點</span></h3><p>地震不是一個人的失落，而是一整個社區的集體創傷。個案問的不只是「他為什麼死」，也是「這個世界還安全嗎」。意義重建處理前者，團體遺族處理後者。</p></div>
+</section>
+
+<!-- 12 PTSD -->
+<section class="slide" data-title="PTSD" data-act="第三幕・創傷">
+  <div class="kicker">TRAUMA</div><h2>PTSD：悲傷之外，創傷在另一條軌道</h2>
+  <p class="lead"><span class="tag t-book">書內</span>定義與 DSM-5。症狀持續一個月以上，才稱創傷後壓力症候群。</p>
+  <div class="grid g2">
+    <div class="box rose"><h3>DSM-5 診斷要件</h3>
+      <p>暴露於真正或具威脅性的死亡、重傷或性暴力，並嚴重影響生活功能（社交、職業等）：</p>
+      <ol style="font-size:14.5px;padding-left:20px;margin:4px 0"><li>侵入性症狀（不斷回憶、解離等）</li><li>持續逃避與創傷有關的刺激</li><li>認知與情緒的負面改變（失憶、「我永遠失去靈魂了」、沮喪、憂鬱）</li><li>警覺性與反應性的顯著改變（過度警覺、注意力不集中、睡眠困擾）</li><li>持續一個月以上</li></ol></div>
+    <div class="box teal"><h3>考題常追問的三件事</h3>
+      <p><b>與急性壓力症怎麼分</b> <span class="tag t-ext">書外補充</span>：症狀相似，關鍵是時間，急性壓力症為創傷後約 3 天到 1 個月，超過 1 個月才轉為 PTSD。</p>
+      <p><b>成因觀點</b>：生理（杏仁核、HPA 軸）、學習理論（古典制約與逃避增強）、認知（創傷記憶沒被整合與負向信念）。</p>
+      <p><b>實證有效治療</b>：創傷焦點認知行為治療、延長暴露、EMDR。</p>
+      <p style="font-size:13px;color:var(--muted)">市北 107 那題 30 分有 6 小題，可直接按這三塊搭骨架。</p></div>
+  </div>
+  <div class="box blue" style="margin-top:12px"><h3>悲傷輔導 vs 創傷諮商 <span class="tag t-me">觀點</span><span class="tag t-exam">考點</span></h3><p>國北護 110 的申論題。悲傷輔導處理「失去了誰」，核心是關係與意義；創傷諮商處理「發生了什麼」，核心是安全與記憶整合。兩者會在災難喪親時重疊，順序上通常先穩定與安全，再談失落。</p></div>
+</section>
+
+<!-- 13 EMDR -->
+<section class="slide" data-title="EMDR 八階段" data-act="第三幕・創傷">
+  <div class="kicker">EMDR</div><h2>眼動減敏與歷程更新：八階段</h2>
+  <p class="lead"><span class="tag t-book">書內</span>Francine Shapiro 創建，可視為暴露療法的一種形式，整合多種治療成分，加上規律眼動與雙側刺激。<span class="tag t-exam">考點</span>名詞題兩校考過；選擇題答案為 PTSD。</p>
+  <div class="eye"><i id="eyeDot"></i></div>
+  <div style="margin-bottom:10px"><button class="btn" id="eyePlay" aria-label="暫停" title="暫停／播放" style="display:inline-flex;align-items:center;gap:6px"><svg id="eyeIco" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.6" height="12" rx="1"/><rect x="9.4" y="2" width="3.6" height="12" rx="1"/></svg><span id="eyeLbl">暫停</span></button> <button class="btn" id="eyeSpd">速度：中</button> <span style="font-size:13px;color:var(--muted)">示意：手指約往返 12 到 24 次，眼球跟隨。</span></div>
+  <div class="steps" id="emTabs"></div><div id="emPanel"></div>
+</section>
+
+<!-- 14 PTG / 復原力 -->
+<section class="slide" data-title="復原力與創傷後成長" data-act="第三幕・創傷">
+  <div class="kicker">RESILIENCE & PTG</div><h2>復原力是「回得來」，創傷後成長是「長出新的」</h2>
+  <p class="lead"><span class="tag t-ext">書外補充</span><span class="tag t-exam">考點</span>市北 113、北護 110 都考。國北 109 申論題要你區分兩者。</p>
+  <div class="grid g2">
+    <div class="box teal"><h3>心理韌性 resilience</h3><p>面對逆境、創傷或壓力時，能適應並恢復功能的能力與歷程。重點是「維持與回復」，是動態歷程，不是特質標籤。</p>
+      <p><b>resilience zone</b>：神經系統在可承受範圍內的狀態，能感受情緒也能調節。<br><b>exhaustion funnel</b>：壓力超出範圍後，一路往耗竭收窄的漏斗。<br><span style="font-size:13px;color:var(--muted)">二詞源自創傷復原模型的語彙，作答時以概念說明並標【待補】出處。</span></p></div>
+    <div class="box warm"><h3>創傷後成長 PTG: post-taumatic growth</h3><p>Tedeschi 與 Calhoun（1996）：與創傷奮戰之後出現的正向心理改變，不是創傷本身帶來好處。</p>
+      <p><b>五個面向</b>：人際關係、新的可能性、個人力量、靈性改變、對生命的欣賞。</p>
+      <p><b>關鍵</b>：成長來自掙扎，不是「看開」，更不能用來要求個案正向。</p></div>
+  </div>
+  <div class="box blue" style="margin-top:12px"><h3>結合生態系統理論（國北 109 的 12 分）</h3>
+    <p>Bronfenbrenner 的層次：微系統（家人、同儕）、中系統（家校互動）、外系統（社區資源、父母工作）、大系統（文化、政策）、時間系統。諮商師鼓勵成長，不只在個案身上做功，也調動各層資源，例如家人的支持、學校安排、社區的集體悼念儀式。</p></div>
+</section>
+
+<!-- 15 TIC -->
+<section class="slide" data-title="創傷知情與 ACEs" data-act="第三幕・創傷">
+  <div class="kicker">TRAUMA-INFORMED</div><h2>創傷知情：問「你發生了什麼事」，而不是「你怎麼了」</h2>
+  <p class="lead"><span class="tag t-ext">書外補充</span><span class="tag t-exam">考點</span>淡江 109、政大 109、111、112。</p>
+  <div class="grid g2">
+    <div class="box teal"><h3>創傷知情照顧 TIC 的四個 R <span style="font-size:12px;font-weight:400">（SAMHSA 常用說法）</span></h3>
+      <ul><li><b>Realize</b> 理解創傷影響很廣</li><li><b>Recognize</b> 辨識創傷徵象</li><li><b>Respond</b> 把創傷知識放進政策與實務</li><li><b>Resist re-traumatization</b> 避免再度創傷</li></ul>
+      <p style="font-size:13px;color:var(--muted)">常搭配的原則：安全、可信賴、選擇與賦權、合作、文化回應。</p></div>
+    <div class="box warm"><h3>ACEs 童年逆境經驗</h3>
+      <p>Felitti 等人（1998）Kaiser 大規模研究：童年的虐待、忽視與家庭功能失調越多，成年後身心健康風險越高，呈劑量反應。</p>
+      <p><b>用在拒學青少年（政大 111）</b>：拒學不只是行為問題，先看創傷負荷與神經系統警戒，評估安全，再與學校、家庭、醫療系統協作。</p></div>
+  </div>
+  <div class="box blue" style="margin-top:12px"><h3>學校三級輔導（政大 109 的 25 分）</h3><p>初級：全校性的創傷知情環境與復原力培養；二級：針對高風險學生的小團體與篩檢；三級：個別化、跨專業的處遇與轉介。<span class="tag t-ext">書外補充</span>WISER 模式：。</p></div>
+</section>
+
+<!-- 16 個案一 -->
+<section class="slide" data-title="個案概念化" data-act="第四幕・實戰">
+  <div class="kicker">CASE 1</div><h2>緬甸地震個案：用 Worden 四任務拆解</h2>
+  <p class="lead"><span class="tag t-book">書內</span>講義題幹：緬甸籍個案因地震創傷前來求助（嘉大改編，25 分）。答二假設個案在災難中痛失親人；答一舉例「沒有丈夫」要決定搬進組合屋或投靠親友。</p>
+  <div class="grid g2">
+    <div class="box"><h3>① 先評估（個案的四層反應，答一）</h3>
+      <p><b>情感</b>：悲傷、憤怒、罪惡感、焦慮、憂鬱<br><b>認知</b>：否認、困惑<br><b>行為</b>：焦躁、注意力不集中、退縮、哭泣<br><b>生理</b>：失眠、呼吸與腸胃困擾</p>
+      <p style="font-size:13px;color:var(--muted)">答二還強調首次諮商先了解創傷事件，以及目前對生活的影響。</p></div>
+    <div class="box blue"><h3>② 把關：悲傷還是創傷？ <span class="tag t-me">觀點</span></h3><p>災難事件發生已有一段時間仍無法恢復，要同時看 PTSD 症狀（侵入、逃避、警覺）。若有，先穩定與安全，必要時轉介，再回到哀傷任務。</p></div>
+  </div>
+  <div class="tabs" style="margin-top:12px" id="caseTabs"></div><div id="casePanel"></div>
+</section>
+
+<!-- 17 個案二 -->
+<section class="slide" hidden data-title="個案概念化（二）" data-act="第四幕・實戰"><!-- 已隱藏：移除 hidden 屬性即可恢復 -->
+  <div class="kicker">CASE 2</div><h2>同一個案，換一副眼鏡</h2>
+  <p class="lead"><span class="tag t-me">觀點</span>講義的答案停在任務模型。申論要拉高分數，可再多寫一個新典範的視角，並做批判。點下面切換鏡頭。</p>
+  <div class="tabs" id="lensTabs"></div><div id="lensPanel"></div>
+  <div class="box rose" style="margin-top:12px"><h3>收尾批判，一句話可以得分</h3><p>任務模型提供清晰的介入點，但預設了「可完成」的終點；新典範承認悲傷不必結案，卻較難操作化。緬甸個案處在集體創傷與文化脈絡中，建議以任務模型為骨架，輔以繼續連結與意義重建，並尊重其宗教與喪葬儀式。</p></div>
+</section>
+
+<!-- 18 名詞卡 -->
+<section class="slide" data-title="名詞解釋翻卡" data-act="第四幕・實戰">
+  <div class="kicker">FLASHCARDS</div><h2>18 題名詞解釋翻卡</h2>
+  <p class="lead">先自己默寫 1 分鐘，再點卡翻面對照擬答。擬答由 mock_answer 產出，約 20 分鐘手寫量。</p>
+  <div class="tabs"><button class="btn on" data-f="all">全部</button><button class="btn" data-f="north">只看北護</button><button class="btn" data-f="todo">還沒會的</button><span id="fcStat" style="margin-left:auto;font-size:13px;color:var(--muted)"></span></div>
+  <div id="fcBox"></div>
+</section>
+
+<!-- 19 申論 -->
+<section class="slide" data-title="申論題演練" data-act="第四幕・實戰">
+  <div class="kicker">ESSAYS</div><h2>五題高頻申論，附架構與評分點</h2>
+  <p class="lead">按「計時 5 分鐘先列大綱」，再展開對照。擬答由 mock_answer 產出。</p>
+  <div style="margin-bottom:8px"><button class="btn" id="timerBtn">開始 5 分鐘</button> <span id="timerOut" style="font-variant-numeric:tabular-nums;margin-left:8px"></span></div>
+  <div id="essayBox"></div>
+</section>
+
+<!-- 20 總整理 -->
+<section class="slide" data-title="總整理與自測" data-act="第四幕・實戰">
+  <div class="kicker">WRAP UP</div><h2>一頁速記與自測</h2>
+  <div class="grid g2">
+    <div>
+      <table>
+        <tr><th>主題</th><th>一句話</th></tr>
+        <tr><td>Kübler-Ross</td><td>否認、憤怒、討價還價、沮喪、接受，非線性</td></tr>
+        <tr><td>Faulkner</td><td>逆、遍、因、停</td></tr>
+        <tr><td>Worden</td><td>接受真實、經驗痛苦、重新適應、投注他處</td></tr>
+        <tr><td>十大原則</td><td>A 做、B 等、C 看</td></tr>
+        <tr><td>繼續連結</td><td>關係轉型，不必切斷</td></tr>
+        <tr><td>雙軌擺盪</td><td>失落導向與復原導向來回</td></tr>
+        <tr><td>意義重建</td><td>重建被失落打碎的意義世界</td></tr>
+        <tr><td>PTSD</td><td>侵入、逃避、認知情緒負向、警覺，超過一個月</td></tr>
+        <tr><td>EMDR</td><td>八階段，暴露加雙側刺激</td></tr>
+        <tr><td>PTG</td><td>掙扎之後的新成長，五面向</td></tr>
+      </table>
+    </div>
+    <div class="box"><h3>自測（點選答案）</h3><div id="quiz"></div></div>
+  </div>
+</section>
+
+  </main>
+  <nav class="nav"><button id="prev">上一頁</button><div class="bar"><i id="barFill"></i></div><span id="cnt" style="font-size:13px;color:var(--muted);margin-right:12px;font-variant-numeric:tabular-nums"></span><button id="next">下一頁</button></nav>
+</div>
+
+<script>
+const TERMS_MD = "# 悲傷輔導／創傷 名詞解釋 擬答（20 分鐘手寫速度）\n\n> 說明：依配分控制字數（5 分約 150 到 180 字，6 分約 200 字，10 分約 300 到 350 字）。標【待補】處為作者不確定的年代或出處，請對照講義補上，勿直接抄寫。\n\n## 1. 眼動減敏重建法 EMDR（彰師大103 5分／政大107 5分）\n\n**擬答**\nEMDR 由 Shapiro 於 1987 年前後發展，奠基於「適應性訊息處理模式」（AIP），認為創傷記憶因未被適當處理而卡在神經系統，造成症狀。治療時讓個案專注創傷畫面，同時給予雙側刺激（眼動、輕拍、聽覺），促進記憶重新整合。八階段：評估、準備、衡鑑、減敏感、建立（正向認知）、全身掃描、家庭作業（結案）、再評估。\n要點：\n1. 以 SUD 與 VOC 量化困擾與信念可信度。\n2. 不需詳述創傷細節，個案負荷較低。\n3. 可用於 PTSD 等創傷議題。\n應用與批判：療效獲多項指引肯定，但「眼動是否為必要成分」仍有爭議，需先做好穩定化準備。\n\n**關鍵字**：Shapiro、AIP、雙側刺激、八階段、SUD\n\n## 2. 替代性創傷 vicarious traumatization（市北109 5分）\n\n**擬答**\n指助人者因長期接觸個案的創傷故事與細節，使自身的認知基模（安全、信任、控制、自尊、親密）產生持久改變。McCann 與 Pearlman（1990）依建構主義自我發展理論提出，Pearlman 與 Saakvitne（1995）續有發展。\n要點：\n1. 累積性、漸進性，影響助人者的世界觀與人際。\n2. 不同於 Figley 的同理疲憊（偏症狀），也不同於職業倦怠（偏工作壓力）。\n3. 症狀可類似創傷反應，如侵入想法、麻木、對人失去信任。\n應用：需督導、同儕支持、個人治療與平衡生活，以預防與修復。\n\n**關鍵字**：McCann與Pearlman、認知基模、累積性、同理疲憊、督導\n\n## 3. 童年逆境經驗 ACEs（淡江109 10分）\n\n**擬答**\nACEs（Adverse Childhood Experiences）指 18 歲前經歷的負面事件。Felitti 等人（1998）與美國 CDC 及 Kaiser Permanente 合作的大型研究發現，童年逆境與成年後的身心疾病及死亡風險有顯著關聯。原始研究包含十類：虐待（身體、情緒、性）、忽視（身體、情緒），以及家庭功能不全（目睹家暴、物質濫用、精神疾病、父母分離離婚、家人入獄）。\n要點：\n1. 劑量反應：ACE 分數愈高，憂鬱、成癮、自殺、心血管疾病、肝病等風險愈高。\n2. 機制：長期毒性壓力（toxic stress）影響腦發展、免疫與壓力調節。\n3. 具世代傳遞性，常聚集出現而非單一事件。\n批判：以成人回溯自述，有記憶偏誤；樣本偏向中產白人，忽略社區與結構性逆境（後續有擴充版 ACEs）；分數不等於命運，保護因子與韌性可緩衝。\n應用：作為篩檢與預防依據，推動創傷知情照護。\n\n**關鍵字**：Felitti、十類逆境、劑量反應、毒性壓力、保護因子\n\n## 4. 創傷知情 Trauma-informed（淡江109 10分）\n\n**擬答**\n創傷知情是一種服務與組織取向：不先問「你怎麼了」，而是理解「你經歷了什麼」，並確保服務不造成再度創傷。Harris 與 Fallot（2001）倡議此概念；SAMHSA（2014）整理出架構。\n要點：\n1. 四個 R：Realize（體認創傷普遍與影響）、Recognize（辨識徵象）、Respond（將知識融入政策與實務）、Resist re-traumatization（避免再創傷）。\n2. 六大原則（SAMHSA）：安全；可信任與透明；同儕支持；合作與互惠；賦權、發聲與選擇；文化、歷史與性別議題的敏感。\n3. 適用對象不限個案，也包含工作人員，涵蓋學校、醫療、社福、司法。\n區分：它是整體的態度與系統，不等於創傷專門治療（如 TF-CBT、EMDR）。\n批判：概念廣、操作化與成效評估仍待加強，需防止流於口號。\n\n**關鍵字**：4R、SAMHSA、安全、賦權、避免再創傷\n\n## 5. the resilience zone（北護110 10分）\n\n**擬答**\n【待補：此詞出處與作者，我不確定，請對照講義；以下以創傷與韌性文獻的一般用法作答，並可連結 Miller-Karas 的社區韌性模式 CRM（2015）與 Siegel 的「容納之窗」】\nResilience zone（韌性區）指個體神經系統處於平衡、有彈性的狀態：面對壓力時能感受情緒，又能思考、與人連結並恢復，如同容納之窗內的運作。\n要點：\n1. 在韌性區內，交感與副交感調節良好，能彈性因應。\n2. 壓力或創傷會使人被推出此區，進入過度激發（焦慮、憤怒、衝動）或低度激發（麻木、疲憊、解離）。\n3. 可透過覺察身體感受、穩定化、呼吸、接地與社會支持，擴大並回到此區。\n應用：助人者先認識自己的區間，作為自我照顧與督導的指標；同時協助個案辨識與擴大韌性區。\n\n**關鍵字**：韌性區、容納之窗、神經系統調節、過度激發、低度激發\n\n## 6. the exhaustion funnel（北護110 10分）\n\n**擬答**\n【待補：出處我不確定（疑似助人者替代性創傷與自我照顧文獻中的模型，請對照講義確認作者與年份）；以下依其比喻意涵作答】\nExhaustion funnel（耗竭漏斗）比喻助人者在長期壓力下，生活與心理選擇如漏斗般逐步縮窄，終至耗竭。\n要點：\n1. 起點：工作負荷與他人苦痛持續累積，初期仍能勉力維持。\n2. 下滑：為了應付，不斷犧牲睡眠、休閒、關係與自我照顧，資源與彈性減少，視野變窄，出現易怒、麻木、冷漠、憤世。\n3. 底端：耗竭，身心症狀、效能與同理心下降，並可能伴隨替代性創傷。\n4. 與 resilience zone 對照：漏斗是離開韌性區的惡性循環。\n應用：及早辨識警訊，主動增加選擇與支持（督導、界限、休息、意義感），才能逆轉漏斗。\n\n**關鍵字**：耗竭漏斗、助人者、選擇縮窄、自我照顧、預警\n\n## 7. 替身 double（心理劇技術，市北110 5分）\n\n**擬答**\n替身是 Moreno 心理劇的核心技術之一。由輔角（或團體成員、導演）站在主角身旁或身後，以第一人稱說出主角內在未表達、被壓抑或不自覺的感受、想法與需求。\n要點：\n1. 作用：增進情緒覺察、陪伴主角、深化暖身與宣洩。\n2. 主角可回應「是」或「不是」並修正，由主角確認準確度。\n3. 與角色互換、鏡射並列為基本技術。\n應用：悲傷輔導中替身可代為說出對逝者未說的話；批判：替身須審慎同理，避免投射自己的內容。\n\n**關鍵字**：Moreno、替身、輔角、說出內在、心理劇\n\n## 8. Trauma-informed care（政大112 5分）\n\n**擬答**\n創傷知情照護是將創傷知識融入整個服務體系的取向，核心是體認創傷的普遍性與影響，使照護者辨識創傷徵象，並避免再度創傷。SAMHSA（2014）提出四個 R（體認、辨識、回應、抗拒再創傷），並以安全、可信任、同儕支持、合作、賦權與文化敏感為原則。\n要點：\n1. 視角由「你怎麼了」轉為「你經歷了什麼」。\n2. 涵蓋環境、流程、人員訓練與自我照顧。\n3. 不等同於創傷專門治療。\n應用：用於學校、醫療與社福；批判：成效證據仍在累積。\n\n**關鍵字**：SAMHSA、4R、安全、賦權、再創傷\n\n## 9. Neimeyer 意義重建悲傷治療 Meaning Reconstruction Grief Therapy（北護112 6分）\n\n**擬答**\nNeimeyer（2001 前後）以建構主義為基礎，主張失落挑戰個人原有的意義系統與自我敘事，悲傷是重建意義世界的歷程，而非單純去除情緒或切斷關係。\n要點：\n1. 核心歷程：理解事件（sense-making）、發現益處（benefit-finding）、身分重建（identity change）【引用細節待補確認年份】。\n2. 技術：重述失落故事、未寄出的信、空椅、寫作、敘事與象徵物，協助編織逝者在生命故事中的位置。\n3. 治療者採好奇與陪伴的立場，不預設單一悲傷軌跡。\n應用與批判：與繼續連結、敘事治療相容；對高度創傷或複雜性悲傷需搭配穩定化。\n\n**關鍵字**：Neimeyer、建構主義、意義重建、敘事、身分重建\n\n## 10. 哀傷的繼續連結 continuing bonds（北護112 6分）\n\n**擬答**\nKlass、Silverman 與 Nickman（1996）提出，健康的悲傷不必切斷與逝者的關係，而是在內在重新定位並持續連結。此觀點挑戰 Freud（1917）「哀悼與憂鬱」所主張的撤回情感投注（decathexis）。\n要點：\n1. 表現形式：夢見、對話、紀念物、儀式、將逝者價值內化。\n2. 呼應 Worden 第四任務：在開展新生活時，找到與逝者的持久連結。\n3. 文化脈絡：華人祭祖文化與此契合。\n批判與應用：連結是否適應，取決於是否讓人能向前生活，過度執著或否認死亡則需評估。\n\n**關鍵字**：Klass、繼續連結、Freud撤回投注、Worden第四任務、儀式\n\n## 11. Stroebe 和 Schut 雙軌擺盪模式 Dual-Process Model（北護112 6分）\n\n**擬答**\nStroebe 與 Schut（1999）提出，面對失落時，個人在兩種因應間來回擺盪（oscillation）。\n要點：\n1. 失落導向：悲傷工作、思念、回顧、哭泣、與逝者連結。\n2. 復原導向：處理生活改變、學習新角色與技能、逃避或暫停悲傷。\n3. 擺盪：兩者交替，喘息本身具有調適功能，沒有單向階段。\n批判與應用：補足 Kübler-Ross 階段論與 Worden 任務的線性限制，也可解釋性別與文化差異；但實證檢驗仍有限，擺盪失衡（只停在一端）可能是問題指標。\n\n**關鍵字**：Stroebe與Schut、失落導向、復原導向、擺盪、非線性\n\n## 12. Zinner 團體遺族 group survivorship（北護112 6分）\n\n**擬答**\n【待補：我對 Zinner 的原始文獻與年代不確定，以下依概念名稱與常見說明作答，請對照講義補充】\n團體遺族指整個團體（班級、團隊、機構、社區）共同經歷成員死亡或重大失落，團體作為一個整體成為「遺族」，而不只是個別成員各自悲傷。\n要點：\n1. 單位：除個人反應外，也要看團體動力，如角色失衡、規範改變、責任歸因與凝聚力變化。\n2. 介入：以團體為對象，提供資訊、哀悼儀式、共同敘說與重建團體功能。\n3. 注意個別差異，部分成員需個別追蹤。\n應用：學校班級或組織遭遇意外、自殺時，進行團體悲傷輔導與危機處理。\n\n**關鍵字**：Zinner、團體遺族、團體動力、集體哀悼、危機介入\n\n## 13. 創傷後壓力症候群 PTSD（屏大112 10分）\n\n**擬答**\nPTSD 是個體暴露於實際或威脅性的死亡、嚴重傷害或性暴力（準則 A，可為親身經歷、目睹、得知親近他人遭遇，或重複暴露於細節）後，出現的持續性壓力反應。DSM-5 歸入「創傷與壓力相關障礙症」，症狀持續超過一個月；三天至一個月內為急性壓力症。\nDSM-5 四群症狀：\n1. 侵入：闖入性記憶、夢魘、閃回、對線索的強烈反應。\n2. 迴避：避開相關想法、人事物與場所。\n3. 認知與情緒的負向改變：失憶、自責、負向信念、疏離、無法感受正向情緒。\n4. 警覺性與反應性改變：易怒、過度警覺、驚嚇反應、睡眠與專注困難。\n補充：可有解離亞型與延遲表現；Herman（1992）提出複雜性創傷，ICD-11 另列複雜 PTSD。\n治療：TF-CBT、延長暴露、認知處理治療、EMDR，並重視穩定化與社會支持。\n批判：診斷標準偏西方文化，併發憂鬱與成癮需一併評估。\n\n**關鍵字**：準則A、侵入、迴避、負向認知情緒、警覺性\n\n## 14. 表達性藝術治療 Expressive Arts Therapy（市北112 5分）\n\n**擬答**\n表達性藝術治療整合視覺藝術、音樂、舞動、戲劇、寫作等多元媒材，透過創作歷程促進自我探索、情緒表達與療癒。代表人物如 McNiff、Knill（跨媒材 intermodal）與 Natalie Rogers（人本取向）。\n要點：\n1. 重歷程而非成品，不需藝術技巧。\n2. 提供非語言途徑，適合語言難以表達的創傷、悲傷與兒童。\n3. 媒材轉換可打開新的觀點與象徵。\n應用與批判：可降低防衛，協助安全釋放與意義建構；創傷個案需控制暴露強度並確保安全。\n\n**關鍵字**：多元媒材、跨媒材、歷程重於成品、非語言、象徵\n\n## 15. 心理韌性 Resilience（市北113 5分）\n\n**擬答**\n心理韌性指個體在逆境、創傷或重大壓力下，仍能適應、恢復甚至成長的能力與歷程。研究源自 Garmezy、Werner（夏威夷考艾島縱貫研究）與 Rutter，Masten 稱之為「平凡的魔法」（ordinary magic）【年代待補】。\n要點：\n1. 保護因子：個人（樂觀、自我效能）、家庭（穩定照顧者）、社區（支持網絡）。\n2. 韌性是動態歷程，會隨情境與時間變化，不是固定特質。\n3. 可被培養。\n批判與應用：避免把責任歸給個人而忽略結構因素；輔導上強化保護因子與支持系統。\n\n**關鍵字**：保護因子、考艾島、Masten、動態歷程、適應\n\n## 16. 創傷後遊戲 Posttraumatic Play（市北113 5分）\n\n**擬答**\nTerr（1981）研究 Chowchilla 校車兒童綁架事件後發現，兒童會在遊戲中重複演出創傷主題，稱創傷後遊戲。\n要點：\n1. 特徵：強迫、重複、單調、缺乏愉悅與創意，內容接近字面重現（literal）。\n2. 玩後焦慮未降低，不同於一般遊戲能宣洩並化解焦慮。\n3. 常伴隨侵入、夢魘、害怕與創傷線索。\n應用：遊戲治療提供安全情境，治療者陪伴並引導轉化主題，由被動重演走向掌控與整合；批判：不可只當作宣洩，需評估兒童反應。\n\n**關鍵字**：Terr、重複、字面重現、缺乏愉悅、遊戲治療\n\n## 17. 創傷後成長 PTG（市北113 5分）\n\n**擬答**\nTedeschi 與 Calhoun（1996）提出，個體在掙扎面對高度挑戰的生命事件後，產生正向心理改變。基礎是核心信念被創傷震撼（呼應 Janoff-Bulman 的破碎假設）。\n要點：\n1. 五個面向：個人力量、新的可能性、與他人關係、欣賞生命、靈性或存在的改變。\n2. 歷程：核心信念被撼動、有意圖的反思（deliberate rumination）、自我揭露與社會支持。\n3. 量表為 PTGI。\n批判與應用：成長與痛苦可並存，不可強迫個案成長；部分成長可能是錯覺性因應；治療者以「專家同伴」姿態陪伴。\n\n**關鍵字**：Tedeschi與Calhoun、五面向、核心信念、有意圖反思、PTGI\n\n## 18. 創傷治療中的雙重覺知 dual awareness（北護113 6分）\n\n**擬答**\n雙重覺知指個案在處理創傷記憶時，同時覺察「此時此地的安全」與「過去創傷經驗」，如一腳在當下、一腳在過去。常見於身體取向創傷治療（Rothschild 2000；Ogden 的感覺動作取向）與 EMDR【具體出處待補】。\n要點：\n1. 防止被創傷淹沒、解離或再度創傷。\n2. 治療者以觀察當下身體、呼吸、環境及與治療者的連結作錨定。\n3. 若失去雙重覺知，須放慢、接地、回到安全。\n應用：配合「油門與煞車」調節暴露強度；治療者亦需同時覺察自己的反應，避免替代性創傷。\n\n**關鍵字**：雙重覺知、當下與過去、錨定、接地、避免淹沒\n";
+const ESSAYS_MD = "# 悲傷輔導五題申論模擬解答\n\n> 設定：考生 20 分鐘手寫速度（每分鐘約 35 到 45 字），E1 配分 25 分約 1000 字，其餘約 700 到 900 字。\n> 標【待補】者為年代或出處不確定，考前請自行查證，考場不確定時可略去年份只寫學者名與主張。\n\n---\n\n## E1. 近年來全球天災頻傳，有位來自緬甸的個案因地震創傷前來求助，試問你會如何對他進行哀傷諮商？（嘉大改編，25%）\n\n**解題思路**\n\n1. 題型是「案例＋歷程」題，25 分最重，要求寫出完整諮商流程，不能只列名詞。\n2. 關鍵字有三個：地震創傷（創傷與哀傷交織）、緬甸（跨文化、語言、可能離散）、哀傷諮商（Worden 架構）。\n3. 書內架構是四任務＋十大原則＋技術，要「有深度」就得加現代理論：雙軌擺盪（Stroebe & Schut）與繼續連結（Klass 等）。\n4. 陷阱：直接叫個案面對痛苦。災後創傷要先穩定安全，再談哀悼，這是加分處。\n5. 措辭策略：先下前提，再依時間順序寫，每一步附技術與理由，最後用評估與轉介收尾。\n\n**答題架構**\n\n1. 概念化與前提（創傷＋哀傷＋文化）\n2. 初期：安全穩定、建立關係、評估\n3. 中期：Worden 四任務與技術，搭配雙軌擺盪\n4. 後期：繼續連結、意義重建、情緒投注他處\n5. 防衛檢查、病態界定與轉介\n\n**擬答**\n\n地震個案的處境是創傷與哀傷交織，失去的可能是親人、家園、生計與安全感，加上他是緬甸人，涉及語言、佛教文化觀與可能的離散處境，所以我以 Worden 的悲傷任務為骨幹，並用現代理論補強。\n\n一、概念化與初期穩定。先評估失落類型、與逝者關係、急性創傷症狀（侵入、逃避、過度警覺）與支持系統。若有通譯，需事先講好保密與中立。首要是安全與穩定，協助睡眠、生活秩序，教穩定化技巧如呼吸與著陸，並尊重其宗教儀式與喪葬習俗。這是因為尚在危機中就強迫回顧，容易二度創傷。\n\n二、Worden 四任務。\n任務一接受失落的真實性：運用十大原則中的「體認失落」，邀請個案敘說地震當天與失去的經過，必要時用回憶錄、照片與喚引語彙（如用「過世」而非含糊的「離開」），讓現實逐漸被承認。\n任務二經驗悲傷的痛苦：依「界定並表達感情」，辨認悲傷、罪疚（為何我活下來）、憤怒、焦慮，並用寫信、繪畫、空椅與角色扮演讓情緒有出口。同時闡明正常悲傷，降低「我是不是瘋了」的恐懼。\n任務三重新適應逝者不存在的環境：協助「在失去逝者情況下活下去」，包括重拾逝者原本承擔的生活角色、處理住處與經濟，並培養新技能。\n任務四將情緒活力投注他處：以情感轉移為原則，不是忘記，而是為逝者在心中找到適當位置，繼續建立新關係與活動。\n\n三、雙軌擺盪的運用。Stroebe 與 Schut（1999）指出健康適應是在「失落導向」（思念、哭泣）與「復原導向」（處理生活、嘗試新事物）之間擺盪。因此我不要求個案一直宣洩，也允許他暫時喘息，擺盪中途的逃避被視為調節而非否認，這正好呼應創傷後需要劑量控制。\n\n四、繼續連結與意義重建。Klass、Silverman 與 Nickman（1996）主張，關係不必切斷，可以轉為內在連結。我會運用象徵物、空椅引導想像，讓個案與逝者對話，並可結合其佛教的迴向與祭祀實踐。再依「尋找失落意義」，探問這場災難如何改變他的價值與生命方向（Neimeyer 意義重建【待補年代】）。\n\n五、檢查防衛與轉介。依「給時間」與「允許個別差異」，不預設時程；檢查酗酒、過度忙碌等防衛。若出現持續超過一年的嚴重思念、功能受損、自殺意念或解離，依「界定病態並轉介」，轉介精神科或創傷治療（持續性哀傷症）。\n\n整體而言，是先穩定、再哀悼、擺盪調節、連結逝者、重建意義，並兼顧文化。\n\n**評分點**\n\n- 點出創傷與哀傷交織，並先穩定安全再哀悼\n- 文化敏感：語言、通譯、宗教與喪葬儀式\n- Worden 四任務逐項寫出，且各配技術\n- 十大原則至少帶入六項以上關鍵詞\n- 技術：喚引語彙、象徵物、寫信、繪畫、角色扮演、回憶錄、空椅\n- 現代理論：雙軌擺盪（失落導向與復原導向）與繼續連結\n- 檢查防衛、界定病態與轉介\n\n---\n\n## E2. 喪親者會有哪些悲傷反應？有哪些線索出現時，表示需要更進一步的輔導諮商協助之？（國北護109，20%）\n\n**解題思路**\n\n1. 題型是兩問條列說明，第一問「反應」第二問「警訊」，篇幅約 5：4。\n2. 骨架：Worden 將正常悲傷分四類（感覺、生理感受、認知、行為），是最穩的分類，直接套用。\n3. 第二問用「持續時間、強度、功能損害、危險行為、風險因子」五個維度，最後連到持續性哀傷症。\n4. 陷阱：不要把悲傷反應全說成病態，需先強調「正常」。\n\n**答題架構**\n\n1. 前提：悲傷是正常的整體性反應\n2. 四類悲傷反應（感覺、生理、認知、行為）\n3. 需要進一步協助的線索\n4. 小結\n\n**擬答**\n\n悲傷是對失落的自然反應，並非疾病。Worden 將正常悲傷分為四類：\n\n一、悲傷反應\n（一）感覺：悲傷、憤怒（對逝者、醫療或自己）、罪疚與自責、焦慮、孤寂、疲倦、無助、麻木、解脫與思念。\n（二）生理感受：胸悶喉緊、空虛感、肌肉無力、口乾、對聲音敏感、失眠、食慾改變、易生病。\n（三）認知：不相信、困惑、專注困難、全神貫注於逝者、感覺逝者仍存在，甚至出現短暫幻覺（看見或聽見逝者），多屬正常。\n（四）行為：失眠或食慾障礙、心不在焉、社交退縮、夢到逝者、嘆息哭泣、避免提醒物，或反過來隨身攜帶遺物、重訪舊地。\n\n此外，Kübler-Ross 的否認、憤怒、討價還價、沮喪、接受可作參考，但它不是線性順序【可補批評】。反應亦受文化、宗教與個別差異影響。\n\n二、需要進一步輔導的線索\n（一）時間：悲傷強度長時間未減，依 DSM-5-TR 的持續性哀傷症，成人通常逾 12 個月仍有強烈思念且影響生活【待補：確認兒少為 6 個月】。\n（二）強度：反應異常強烈，如持續的極端罪惡感、憤怒、絕望，或麻木到毫無情緒。\n（三）功能損害：無法工作、上學、照顧自己或家人，長期飲食睡眠失調。\n（四）危險行為：自傷、自殺意念、酗酒藥物濫用、逃避所有提醒物或過度保存逝者房間不動。\n（五）延遲或扭曲：延遲悲傷、慢性悲傷、誇大悲傷、掩飾悲傷（Worden 的複雜性哀傷型態），或身心症狀代替悲傷。\n（六）風險因子：突發或暴力死亡、自殺死亡、與逝者矛盾關係、缺乏支持、多重失落、原有精神疾病，或遭「被剝奪的悲傷」（Doka）。\n（七）共病：重鬱、創傷後壓力症狀。\n\n小結：評估重點不在有沒有悲傷，而在「持續性、強度與功能」，符合者應轉介專業協助。\n\n**評分點**\n\n- Worden 四類反應完整且各有舉例\n- 強調悲傷反應是正常且有個別差異\n- 警訊至少五項：時間、強度、功能、危險行為、風險因子\n- 提到複雜性或持續性哀傷與 DSM-5-TR\n- 提到自殺風險與轉介\n\n---\n\n## E3. 何謂「同理」empathy與「臨在」presence？為何在協助當事人關於臨終、死亡與喪慟的議題時，助人者的同理與臨在是最重要的？（國北護109，20%）\n\n**解題思路**\n\n1. 題型是名詞定義加論述，前半 7 分，後半 13 分，重點是「為什麼最重要」。\n2. 同理用 Rogers 為核心：進入當事人內在參考架構，「彷彿」而不迷失；可補 Egan 的初層與高層同理。臨在可引 Rogers 晚期（1980）所談的臨在、Yalom 存在觀點【待補確切出處頁碼】。\n3. 論述軸線：死亡與喪慟無解方，無法被修復，助人者能給的是「與之同在」，不是答案。\n4. 陷阱：同理不等於同情，臨在不等於沉默什麼都不做。\n\n**答題架構**\n\n1. 同理的定義與層次\n2. 臨在的定義與特徵\n3. 兩者的差異與關係\n4. 為何在臨終、死亡與喪慟中最重要\n5. 小結\n\n**擬答**\n\n一、同理（empathy）。Rogers 定義為進入當事人的內在參考架構，準確感受其情感與意義，如同自己經歷但不失「彷彿」的界線。它包含理解與傳達兩部分，不等於同情（sympathy），後者是站在外面憐憫；也不是認同或給建議。Egan 區分初層同理（反映表面感受）與高層同理（指出隱含的感受與意義）。\n\n二、臨在（presence）。指助人者全然在場，身心專注當下，不急於修復，不被自己的焦慮牽走，以開放與接納陪伴當事人經驗。Rogers 晚年描述，當他完全與當事人同在時，關係本身就具有療癒性。臨在較偏存在性的「我與你同在」，同理則偏認知與情感的理解。兩者相輔：同理是「懂你」，臨在是「陪你」。\n\n三、為何在臨終、死亡與喪慟中最重要\n（一）失落無法被修復：死亡不可逆，任何建議或安慰都可能顯得空洞，甚至傷人，如「節哀」或「他解脫了」。助人者能給的是不逃避的陪伴。\n（二）當事人處於極度孤立：喪慟者常感他人不敢談，臨終者面對死亡焦慮與關係未了。被準確理解與穩定陪伴，能減少孤獨，並使悲傷被「見證」（見證其真實）。\n（三）建立安全，才可能說出：罪疚、憤怒、未竟事務與對死亡的恐懼難以啟齒。同理與臨在創造安全的容器，使情感得以表達，對應悲傷任務的「經驗痛苦」。\n（四）助人者自身的死亡焦慮：若助人者害怕死亡，容易用說教、轉移話題或過度忙碌來防衛。臨在要求助人者先覺察並承受自己的焦慮，才能容納當事人的。\n（五）意義常在關係中浮現：臨終與喪慟的意義重構，是在被理解的關係中發生，而非被教導。\n\n小結：在無法解決的議題面前，技術退位，關係成為最主要的療癒因子，故同理與臨在最重要。\n\n**評分點**\n\n- 同理定義正確：內在參考架構、彷彿、與同情區別\n- 臨在定義：全然在場、不急於修復、關係即療癒\n- 兩者關係與差異\n- 論述至少四個理由，緊扣死亡、臨終、喪慟的不可逆與孤立\n- 提到助人者自身的死亡焦慮\n- 有小結\n\n---\n\n## E4. 請比較悲傷輔導與創傷諮商的異同，並各舉一個理論觀點，說明其中的學者及其重要主張並加以反思批判。（國北護110，20%）\n\n**解題思路**\n\n1. 題型是比較題加理論批判，先共同點，再用同一組維度比較，再各舉一理論並批判。\n2. 比較維度：焦點、核心症狀、目標、歷程、介入技術、介入時機。\n3. 理論選擇：悲傷輔導選 Worden 悲傷任務（或 Stroebe 雙軌）；創傷諮商選 Herman（1992）創傷復原三階段。選熟悉且好批判者。\n4. 陷阱：兩者常重疊（創傷性死亡），別寫成互斥。批判要有論點，如線性、文化、證據。\n\n**答題架構**\n\n1. 兩者共同點\n2. 兩者相異（維度比較）\n3. 悲傷輔導理論：Worden 四任務與批判\n4. 創傷諮商理論：Herman 三階段與批判\n5. 小結\n\n**擬答**\n\n一、相同處。兩者皆處理重大失落或衝擊後的反應，皆強調正常化、建立安全關係、情緒表達與意義重建，且都可能出現睡眠問題、侵入想法與罪疚，在創傷性死亡（意外、自殺、災難）時常並存。\n\n二、相異處\n（一）焦點：悲傷輔導聚焦於「失去所愛的人或物」及與逝者關係；創傷諮商聚焦於「威脅生命的事件」及其對安全感與世界觀的衝擊。\n（二）核心症狀：悲傷是思念、悲傷、空虛；創傷是侵入、逃避、過度警覺、解離。\n（三）目標：悲傷輔導在協助完成悲傷任務、重新安置與逝者的關係；創傷諮商在恢復安全與控制感、整合創傷記憶。\n（四）歷程：悲傷輔導鼓勵接近悲傷、表達思念；創傷諮商須先穩定再處理記憶，避免直接暴露而再創傷。\n（五）技術：前者有空椅、寫信、象徵物；後者有穩定化、暴露、EMDR、認知處理【待補：依所學取用】。\n\n三、悲傷輔導的理論：Worden 的四任務模式。主張哀悼者需完成：接受失落的真實性、經驗悲傷的痛苦、重新適應逝者不存在的環境、將情緒活力投注他處（後期修訂為在新生活中與逝者保持連結）。其貢獻是賦予當事人主動性，不同於被動階段論。\n反思批判：（一）「任務」語言可能被誤讀為必須完成與有標準，造成壓力；（二）順序與內容偏西方個人主義，較少處理集體文化中的儀式與家族角色；（三）對自適應的個別差異如韌性（Bonanno）解釋力有限，有些人未經強烈痛苦仍良好適應；（四）實證支持較弱【待補】。\n\n四、創傷諮商的理論：Herman（1992）《創傷與復原》的三階段：建立安全、回憶與哀悼、重建連結。主張創傷是關係與控制的破壞，復原必須在關係中進行，且先穩定再處理記憶。\n反思批判：（一）階段並非線性，個案常來回；（二）過度強調回憶重述，可能忽略有些人不需要或不適合；（三）源自長期人際創傷的臨床觀察，應用到天災與單一事件須調整；（四）較少涵蓋集體與政治脈絡的文化差異。\n\n五、小結：兩者在創傷性喪慟時應整合，先穩定，再處理創傷記憶與悲傷，並對任何模型保持彈性，不將之當成唯一路徑。\n\n**評分點**\n\n- 共同點與相異點，有明確維度對照\n- 提到兩者在創傷性死亡中的交疊\n- 悲傷與創傷各一理論，學者名與主張正確\n- 批判有具體論點（線性、文化、個別差異、證據）\n- 有小結與整合觀點\n\n---\n\n## E5. 創傷後成長 PTG 的定義與具體經驗；並結合生態系統理論 ecological systems theory，說明諮商師如何鼓勵個案創傷後成長。（國北109，8分＋12分）\n\n**解題思路**\n\n1. 題型是兩問：定義與經驗（8 分，約 300 字），生態系統結合（12 分，約 500 字）。\n2. 第一問：Tedeschi 與 Calhoun（1996）定義與五大領域；第二問以 Bronfenbrenner 五個系統逐層寫「諮商師做什麼」。\n3. 陷阱：PTG 不是「創傷是好事」，也不是人人必然成長，要避免催促正向；需寫出是掙扎的結果。\n\n**答題架構**\n\n1. PTG 定義\n2. 具體經驗（五大領域）\n3. 生態系統與諮商師鼓勵（微觀、中間、外部、宏觀、時間）\n4. 注意事項\n\n**擬答**\n\n一、PTG 的定義與經驗。Tedeschi 與 Calhoun（1996）定義創傷後成長為：個體在與高度創傷或具挑戰性的生命事件掙扎後，所經驗到的正向心理改變，超越了事件前的適應或功能水準。成長來自掙扎的歷程，不是事件本身，亦不等於症狀消失，成長與痛苦可以並存。\n具體經驗有五大領域：（一）與他人關係改變，更珍惜親密、更有同理；（二）看見新的可能性，如轉換職涯、投入助人；（三）個人力量增加，「我熬過了，我比想像堅強」；（四）靈性或存在性改變，信仰深化或對生死有新理解；（五）對生命的欣賞，更重視當下與日常小事。\n\n二、結合生態系統理論。Bronfenbrenner 認為個體嵌在彼此影響的系統中，故鼓勵成長不能只在個人層面。\n（一）微系統（家庭、朋友、學校）：諮商師提供安全同理的關係，邀請家人參與，教導他們用傾聽取代催促，並協助個案說出創傷敘事、重構意義，探問「這經驗讓你看見了什麼」。\n（二）中間系統（微系統之間的互動）：促進家庭與學校、工作單位與醫療的聯繫，如與導師或雇主溝通，協調合適的調整。\n（三）外部系統（個案不直接參與但影響他的）：連結社區資源、同儕支持團體、社福與法律協助，減少次級傷害，並與家人的工作條件等議題倡議。\n（四）宏觀系統（文化、價值、政策）：留意文化對悲傷與成長的詮釋，如宗教觀、污名化；尊重其意義系統，並倡議友善社會論述。\n（五）時間系統（生命歷程與時代）：理解創傷發生在個案發展階段的意義，不要求成長的速度，給予時間，並協助整理過去、現在與未來的連結。\n\n三、注意。成長不可被強迫或預設；需先處理安全與症狀；以個案自己的詞彙看見成長，而非助人者設定。\n\n**評分點**\n\n- 定義含 Tedeschi 與 Calhoun、掙扎歷程、超越先前水準\n- 五大領域具體舉例\n- 生態系統五層完整，且每層有具體諮商師行動\n- 說明成長不等於沒有痛苦、不可強迫\n- 能把個人、關係、社區、文化、時間串成一貫邏輯\n\n---\n\n## 字數與時間\n\n| 題 | 擬答字數（含標點） | 純中文字 | 建議時間 | 判定 |\n|---|---|---|---|---|\n| E1 | 943 | 745 | 25 分 | 未超標，略少於 1000，可補一例 |\n| E2 | 680 | 510 | 20 分 | 略低於 700，可補 Kübler-Ross 批評 |\n| E3 | 672 | 533 | 20 分 | 略低於 700，可補一句臨終案例 |\n| E4 | 815 | 658 | 20 分 | 在範圍內 |\n| E5 | 679 | 539 | 20 分（8＋12） | 略低於 700，時間內可擴寫 |\n| 合計 | 3789 | 2985 | 105 分 | 皆未超標 |\n\n以 python 實際統計「擬答」段落。手寫速度約 35 到 45 字每分鐘，故以含標點字數為準，無超標。\n";
+
+/* ---------- helpers ---------- */
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function md(src){
+  const lines = esc(src||'').split('\n'); let out='', list=null;
+  const close = () => { if(list){ out += `</${list}>`; list=null; } };
+  const inl = t => t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+  for(const raw of lines){
+    const l = raw.trimEnd();
+    let m;
+    if((m = l.match(/^#{3,4}\s+(.*)/))){ close(); out += `<h4>${inl(m[1])}</h4>`; }
+    else if((m = l.match(/^\s*[-*]\s+(.*)/))){ if(list!=='ul'){close(); out+='<ul>'; list='ul';} out += `<li>${inl(m[1])}</li>`; }
+    else if((m = l.match(/^\s*\d+[.、]\s+(.*)/))){ if(list!=='ol'){close(); out+='<ol>'; list='ol';} out += `<li>${inl(m[1])}</li>`; }
+    else if(!l.trim()){ close(); }
+    else { close(); out += `<p>${inl(l)}</p>`; }
+  }
+  close(); return out;
+}
+const store = { get(k,d){ try{ return JSON.parse(localStorage.getItem('grief-'+k)) ?? d; }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem('grief-'+k, JSON.stringify(v)); }catch(e){} } };
+
+/* ---------- deck engine ---------- */
+const ALL = $$('.slide'); const slides = ALL.filter(s=>!s.hidden); let cur = 0;
+const rail = $('#rail');
+(function buildRail(){
+  let lastAct='';
+  slides.forEach((s,i)=>{
+    const act = s.dataset.act.split('・')[0];
+    if(act && act!==lastAct){ const d=document.createElement('div'); d.className='act'; d.textContent=act; rail.appendChild(d); lastAct=act; }
+    const b=document.createElement('button'); b.innerHTML=`<b>${i+1}</b><span>${s.dataset.title}</span>`; b.onclick=()=>{go(i); rail.classList.remove('open');}; rail.appendChild(b);
+  });
+})();
+let fromMap=false;
+function go(i, viaMap){
+  fromMap = !!viaMap;
+  cur = Math.max(0, Math.min(slides.length-1, i));
+  slides.forEach((s,k)=>s.classList.toggle('on', k===cur));
+  $$('#rail button').forEach((b,k)=>b.classList.toggle('on', k===cur));
+  $('#secName').textContent = (slides[cur].dataset.act || '') + '　' + slides[cur].dataset.title;
+  $('#cnt').textContent = (cur+1)+' / '+slides.length;
+  $('#barFill').style.width = ((cur+1)/slides.length*100)+'%';
+  $('#prev').disabled = cur===0; $('#next').disabled = cur===slides.length-1;
+  slides[cur].scrollTop = 0; history.replaceState(null,'','#'+(cur+1)); store.set('cur',cur);
+  if(cur===1) animateBars();
+  $('#closeX').classList.toggle('show', cur!==2 && (fromMap || cur===4));
+}
+$('#closeX').onclick=()=>go(2);
+$('#prev').onclick=()=>go(cur-1); $('#next').onclick=()=>go(cur+1);
+document.addEventListener('keydown',e=>{ if(['INPUT','TEXTAREA'].includes(e.target.tagName)) return; if(e.key==='ArrowRight') go(cur+1); if(e.key==='ArrowLeft') go(cur-1); });
+$('#menuBtn').onclick=()=>rail.classList.toggle('open');
+$('#themeBtn').onclick=()=>{ const d=document.documentElement; const dark=d.dataset.theme==='dark'; d.dataset.theme=dark?'':'dark'; $('#themeBtn').textContent=dark?'深色':'淺色'; store.set('dark',!dark); };
+if(store.get('dark',false)){ document.documentElement.dataset.theme='dark'; $('#themeBtn').textContent='淺色'; }
+
+/* generic tab builder */
+function tabs(hostSel, panelSel, items, render, cls){
+  const host=$(hostSel), panel=$(panelSel);
+  items.forEach((it,i)=>{ const b=document.createElement('button'); if(cls) b.className=''; b.textContent=it.tab; b.onclick=()=>{ $$('button',host).forEach(x=>x.classList.remove('on')); b.classList.add('on'); panel.innerHTML=render(it); }; host.appendChild(b); });
+  $$('button',host)[0].click();
+}
+
+/* ---------- 2 bars ---------- */
+const SCHOOLS=[['北護（含國北護）',10,1],['市北',8,0],['政大',5,0],['彰師',3,0],['淡江',2,0],['高醫',2,0],['屏大',2,0],['亞大',1,0]];
+$('#schoolBars').innerHTML = SCHOOLS.map(([n,v,h])=>`<div class="row ${h?'hi':''}"><span>${n}</span><div class="track"><div class="fill" data-w="${v/10*100}"></div></div><span>${v}</span></div>`).join('');
+function animateBars(){ setTimeout(()=>$$('#schoolBars .fill').forEach(f=>f.style.width=f.dataset.w+'%'),60); }
+
+/* ---------- 3 mindmap ---------- */
+const MM=[
+ {t:'舊典範：階段與任務',c:'#2f5d50',k:[['Kübler-Ross 五階段',5],['Faulkner 死亡概念',6],['Worden 四任務',7],['十大原則',8],['七項技術',9]]},
+ {t:'新典範：連結與意義',c:'#b8793a',k:[['繼續連結',10],['雙軌擺盪',10],['意義重建',11],['團體遺族',11]]},
+ {t:'創傷',c:'#a8505a',k:[['PTSD DSM-5',12],['悲傷 vs 創傷',12],['EMDR 八階段',13]]},
+ {t:'復原與成長',c:'#3f6c8f',k:[['復原力',14],['PTG',14],['生態系統',14]]},
+ {t:'創傷知情',c:'#7a6a9a',k:[['TIC',15],['ACEs',15],['學校三級',15]]},
+ {t:'實戰',c:'#5b7a3a',k:[['緬甸個案',16],['換鏡頭',17],['名詞 18 題',18],['申論 5 題',19]]}
+];
+(function(){
+  const svg=$('#mm'), NS='http://www.w3.org/2000/svg', cx=450, cy=260; let open=new Set();
+  function el(n,a,p){ const e=document.createElementNS(NS,n); for(const k in a) e.setAttribute(k,a[k]); (p||svg).appendChild(e); return e; }
+  function draw(){
+    svg.innerHTML='';
+    MM.forEach((b,i)=>{
+      const ang=(i/MM.length)*Math.PI*2-Math.PI/2, bx=cx+Math.cos(ang)*190, by=cy+Math.sin(ang)*150;
+      el('line',{x1:cx,y1:cy,x2:bx,y2:by,stroke:b.c,'stroke-width':3,opacity:.5});
+      if(open.has(i)) b.k.filter(k=>!ALL[k[1]-1].hidden).forEach((k,j,arr)=>{
+        const sp=(j-(arr.length-1)/2)*0.34, a2=ang+sp, kx=cx+Math.cos(a2)*350, ky=cy+Math.sin(a2)*235;
+        const x=Math.max(60,Math.min(840,kx)), y=Math.max(18,Math.min(500,ky));
+        el('line',{x1:bx,y1:by,x2:x,y2:y,stroke:b.c,'stroke-width':1.5,opacity:.5});
+        const g=el('g',{class:'n'}); const w=k[0].length*14+22;
+        el('rect',{x:x-w/2,y:y-14,width:w,height:28,rx:14,fill:'var(--card)',stroke:b.c,'stroke-width':1.5},g);
+        const t=el('text',{x:x,y:y+5,'text-anchor':'middle'},g); t.textContent=k[0];
+        g.onclick=()=>go(slides.indexOf(ALL[k[1]-1]),true);
+      });
+      const g=el('g',{class:'n'}); const w=b.t.length*14+26;
+      el('rect',{x:bx-w/2,y:by-17,width:w,height:34,rx:17,fill:b.c,stroke:b.c,'stroke-width':1},g);
+      const t=el('text',{x:bx,y:by+5,'text-anchor':'middle',style:'fill:#fff;font-weight:700'},g); t.textContent=b.t;
+      g.onclick=()=>{ open.has(i)?open.delete(i):open.add(i); draw(); };
+    });
+    const c=el('g',{}); el('circle',{cx,cy,r:48,fill:'var(--brand)'},c);
+    const t1=el('text',{x:cx,y:cy-2,'text-anchor':'middle',style:'fill:#fff;font-weight:800;font-size:16px'},c); t1.textContent='悲傷輔導';
+    const t2=el('text',{x:cx,y:cy+16,'text-anchor':'middle',style:'fill:#fff;font-size:11px'},c); t2.textContent='Grief Counseling';
+  }
+  draw();
+})();
+
+/* ---------- 5 Kübler-Ross ---------- */
+const KR=[
+ {tab:'否認',def:'對於事實狀況否認、不相信。',ex:'「我不相信！這一定是老天爺在跟我開玩笑！」',do:'不爭辯、不急著戳破；用清楚而溫和的語彙陳述事實，讓現實一點一點進來。'},
+ {tab:'憤怒',def:'可能將憤怒怪罪於自己、家人朋友、完全陌生的人或物品上。',ex:'「這對我太不公平了！」',do:'接住憤怒底下的痛，不防衛、不說教；區辨憤怒的對象，必要時留意自責與罪惡感。'},
+ {tab:'討價還價',def:'在無助的情緒下試圖找回控制感。',ex:'「可不可以讓事情發生在我身上，讓我來承擔一切。」',do:'理解這是對失控的因應；探索「如果當時…」背後的罪惡感與無力。'},
+ {tab:'沮喪',def:'當發現事實無法改變，悲傷、遺憾的情緒便會越來越強烈。',ex:'「沒有她我也不想活了。」',do:'陪伴悲傷，同時評估自殺風險；這是最需要持續支持的階段。'},
+ {tab:'接受',def:'情緒歸於平靜，理智恢復，有現實感。',ex:'「沒有她一切都不一樣了，但我會努力活下去。」',do:'接受不等於不痛；協助整合失落、重新投入生活，並保留與逝者的內在連結。'}
+];
+tabs('#krTabs','#krPanel',KR,k=>`<div class="grid g2"><div class="box teal"><h3>${k.tab}</h3><p>${k.def}</p><div class="quote">${k.ex}</div><span class="tag t-book">書內</span></div><div class="box warm"><h3>輔導員怎麼做</h3><p>${k.do}</p><span class="tag t-me">觀點</span></div></div>`);
+
+/* ---------- 7 Worden ---------- */
+const WD=[
+ {tab:'任務一 接受失落的真實性',goal:'接受失落的事實，增加失落的現實感。',how:'鼓勵個案談論失落，在心裡一再仔細檢閱死亡事件；可請生者拜訪墓地或存有遺物的住所；與逝者有關的相片、物品、衣物，讓個案具體與之對話。',ex:'用「你的先生死了」而不是「走了」「睡了」。'},
+ {tab:'任務二 經驗悲傷的痛苦',goal:'協助處理已表達或潛在的情感。',how:'幫助生者釋放憤怒、愧疚、焦慮、無助、悲哀；鼓勵把壓抑或否定的情感表達出來；邀請個案寫信或用繪畫表達對逝者的情感與未竟之事。',ex:'寫一封「沒來得及說的話」給逝者。'},
+ {tab:'任務三 重新適應沒有逝者的環境',goal:'克服再適應過程的障礙。',how:'協助個案學習適應與決策技巧；透過角色扮演，針對讓個案害怕的情境做演練，重新看見自身資源並運用在現實生活。',ex:'沒有丈夫時，是否搬進組合屋或投靠親友，一起做決定並演練。'},
+ {tab:'任務四 將情緒活力投注他處',goal:'向逝者告別，以健康方式重新將感情投注在新關係中。',how:'協助個案轉移感情，發展新關係，找到繼續活下去的動力。',ex:'重啟社群連結、參與社區重建。'}
+];
+tabs('#wdTabs','#wdPanel',WD,w=>`<div class="grid g2"><div class="box teal"><h3>目標</h3><p>${w.goal}</p><h3 style="margin-top:10px">輔導員作為</h3><p>${w.how}</p><span class="tag t-book">書內</span></div><div class="box warm"><h3>舉例</h3><p>${w.ex}</p><p style="font-size:13px;color:var(--muted)">舉例改寫自緬甸個案答案，考試時請搭配個案具體化。</p></div></div>`);
+
+/* ---------- 9 Techniques ---------- */
+const TECH=[
+ {n:'喚引的語彙',d:'說「你的兒子死了」而不說「睡了」，引發需要被觸及的痛苦感覺來處理現實層面。',t:[1]},
+ {n:'使用象徵',d:'逝者的相片、信件、錄音帶、衣物，與逝者直接對話而不只是談論。',t:[1,2]},
+ {n:'寫信給逝者',d:'表達對逝者的思想與情感，處理未竟之事。',t:[2,4]},
+ {n:'繪畫',d:'功能與寫信類似，對失去父母的小孩尤其有用，對成人亦有效。',t:[2]},
+ {n:'角色扮演',d:'針對讓生者害怕或麻煩的情境演練，利於重新適應。',t:[3]},
+ {n:'回憶錄',d:'追憶逝者全貌，也將失落整合進生者不斷成長與改變的生命。',t:[3,4]},
+ {n:'引導想像',d:'想像逝者坐在空椅上，對逝者說任何想說的話，力量來自當下的存在感。',t:[2,4]}
+];
+const TT=['全部','任務一','任務二','任務三','任務四'];
+TT.forEach((n,i)=>{ const b=document.createElement('button'); b.className='btn'+(i?'':' on'); b.textContent=n; b.onclick=()=>{ $$('#techTabs .btn').forEach(x=>x.classList.remove('on')); b.classList.add('on'); drawTech(i); }; $('#techTabs').appendChild(b); });
+function drawTech(f){ $('#techGrid').innerHTML = TECH.map(x=>{ const hit=!f||x.t.includes(f); return `<div class="box ${hit?'teal':''}" style="${hit?'':'opacity:.35'}"><h3>${x.n}</h3><p>${x.d}</p><p style="font-size:12.5px;color:var(--muted)">對應：${x.t.map(t=>'任務'+['','一','二','三','四'][t]).join('、')}</p></div>`; }).join(''); }
+drawTech(0);
+
+/* ---------- 13 EMDR ---------- */
+const EM=[
+ {tab:'1 歷史',t:'蒐集當事人歷史資料，完成完整評估後擬定詳細治療計畫，明確(1)記憶功能障礙(2)與困擾問題有關的現況(3)未來發展所需的技巧與行為。'},
+ {tab:'2 準備',t:'建立合作的治療關係；向當事人解釋 EMDR 的實施與效果，並教放鬆技術，建立良好治療氣氛。'},
+ {tab:'3 衡鑑',t:'確認治療目標的每個部分，並於治療前測量行為反應基礎；用圖像式「主觀困擾單元量表」指出與創傷事件的負面認知，並建立正面認知。'},
+ {tab:'4 減敏感',t:'要求當事人想像創傷情境並把注意力放在肢體感覺上，暴露時間不長（約 1 分鐘）；治療者把手指放在視線內，迅速規律地來回移動約 12 至 24 次，眼球隨之移動，並暫時拋除負面想法，說出當下想像、感覺與想法。'},
+ {tab:'5 建立',t:'協助建立新的正面認知，取代先前的負面認知，把創傷事件與適應性信念連結；當事人給予自我正面評價的強度，是維繫效果的核心。'},
+ {tab:'6 全身掃描',t:'同時想像創傷事件與正面認知，從頭到腳在心裡做一次全身掃描，檢視緊張程度，直到程度很細微。'},
+ {tab:'7 家庭作業',t:'提醒下次治療前可能仍會困擾，因此要求寫日記、做放鬆訓練或想像技術。'},
+ {tab:'8 再評估',t:'每次療程開始時，再做一次，與當事人共同評估家庭作業成果；重新界定問題、擬定新目標、再次實施減敏感技術。'}
+];
+tabs('#emTabs','#emPanel',EM,e=>`<div class="box teal"><p>${e.t}</p><span class="tag t-book">書內</span></div>`);
+const spd=[['慢',2.4],['中',1.4],['快',.8]]; let si=1;
+let playing=true;
+const PAUSE='<rect x="3" y="2" width="3.6" height="12" rx="1"/><rect x="9.4" y="2" width="3.6" height="12" rx="1"/>', PLAY='<path d="M4 2.2v11.6a.8.8 0 0 0 1.2.7l9-5.8a.8.8 0 0 0 0-1.4l-9-5.8A.8.8 0 0 0 4 2.2z"/>';
+$('#eyePlay').onclick=()=>{ playing=!playing; $('#eyeDot').style.animationPlayState=playing?'running':'paused'; $('#eyeIco').innerHTML=playing?PAUSE:PLAY; $('#eyeLbl').textContent=playing?'暫停':'播放'; $('#eyePlay').setAttribute('aria-label',playing?'暫停':'播放'); };
+$('#eyeSpd').onclick=()=>{ si=(si+1)%3; $('#eyeDot').style.animationDuration=spd[si][1]+'s'; $('#eyeSpd').textContent='速度：'+spd[si][0]; };
+
+/* ---------- 16 case ---------- */
+const CASE=[
+ {tab:'任務一',a:'讓個案說出「發生了什麼」：地震當天、失去誰、如何得知。使用相片或衣物作為具體焦點，用直接的語彙。',b:'注意文化與宗教的喪葬儀式（個案若無法舉行儀式，這本身是第二重失落）。'},
+ {tab:'任務二',a:'處理愧疚（為什麼我活下來）、憤怒（對災難與救援）、焦慮與無助。邀請寫信或繪畫，處理未竟之事。',b:'同時監測 PTSD 症狀，若創傷反應壓過哀傷，先做穩定化。'},
+ {tab:'任務三',a:'沒有丈夫後的生活決策，例如搬進組合屋或投靠親友；以角色扮演演練讓她害怕的情境，重新看見自身資源。',b:'先確認基本需求（住所、生計、安全），需求未滿足時，談悲傷是奢侈。'},
+ {tab:'任務四',a:'協助向逝者告別，以健康的方式把情感投注到新關係；找到繼續活下去的動力。',b:'留意週年與紀念日，答案二特別強調持續支持的關鍵時刻。'}
+];
+tabs('#caseTabs','#casePanel',CASE,c=>`<div class="grid g2"><div class="box teal"><h3>介入（書內答案的展開）</h3><p>${c.a}</p><span class="tag t-book">書內</span></div><div class="box blue"><h3>我多想一步</h3><p>${c.b}</p><span class="tag t-me">觀點</span></div></div>`);
+
+/* ---------- 17 lens ---------- */
+const LENS=[
+ {tab:'任務模型',q:'「他完成了哪一項任務？卡在哪一項？」',w:'清楚、可操作、適合有限次數的個案與考試作答。',l:'預設悲傷有終點；容易讓個案覺得「我怎麼還沒好」。'},
+ {tab:'繼續連結',q:'「你現在還怎麼和他在一起？」',w:'尊重亞洲文化裡祭拜、託夢、對話的做法；降低「必須放下」的壓力。',l:'需要分辨健康連結與無法接受死亡的執著。'},
+ {tab:'雙軌擺盪',q:'「今天你有哪些時候想他，有哪些時候想先把事情做完？」',w:'把「逃避」重新看成調節；讓個案接受自己時而崩潰時而正常。',l:'難以量化「擺盪」是否健康。'},
+ {tab:'意義重建',q:'「這件事改變了你怎麼看自己與這個世界？」',w:'處理災難後的存在性困惑與信念崩塌。',l:'過早談意義，可能被個案感受為「被要求正向」。'}
+];
+tabs('#lensTabs','#lensPanel',LENS,l=>`<div class="grid g3"><div class="box warm"><h3>諮商師會問</h3><p>${l.q}</p></div><div class="box teal"><h3>強項</h3><p>${l.w}</p></div><div class="box rose"><h3>侷限</h3><p>${l.l}</p></div></div>`);
+
+/* ---------- 18 flashcards ---------- */
+function parseSections(src){ return (src||'').split(/^## /m).slice(1).map(b=>{ const i=b.indexOf('\n'); return {head:b.slice(0,i).trim(), body:b.slice(i+1).trim()}; }); }
+const TERMS=parseSections(TERMS_MD), ESS=parseSections(ESSAYS_MD).filter(e=>/^E\d/.test(e.head));
+let fcFilter='all'; const done=new Set(store.get('done',[]));
+function drawFc(){
+  const box=$('#fcBox');
+  if(!TERMS.length){ box.innerHTML='<div class="note">擬答尚未載入。</div>'; return; }
+  const list=TERMS.map((t,i)=>({...t,i})).filter(t=>fcFilter==='all'||(fcFilter==='north'&&/北護/.test(t.head))||(fcFilter==='todo'&&!done.has(t.i)));
+  box.innerHTML = `<div class="grid g2">`+list.map(t=>`<div><div class="fc" data-i="${t.i}"><div class="in"><div class="f">${esc(t.head.replace(/^\d+\.\s*/,''))}${done.has(t.i)?'<span style="font-size:13px;color:var(--brand2)">已會</span>':''}</div><div class="b md">${md(t.body)}</div></div></div><button class="btn" data-m="${t.i}" style="margin-top:6px">${done.has(t.i)?'取消已會':'標記已會'}</button></div>`).join('')+`</div>`;
+  $$('.fc',box).forEach(c=>c.onclick=()=>c.classList.toggle('flip'));
+  $$('[data-m]',box).forEach(b=>b.onclick=()=>{ const i=+b.dataset.m; done.has(i)?done.delete(i):done.add(i); store.set('done',[...done]); drawFc(); });
+  $('#fcStat').textContent=`已會 ${done.size} / ${TERMS.length}`;
+}
+$$('.tabs [data-f]').forEach(b=>b.onclick=()=>{ $$('.tabs [data-f]').forEach(x=>x.classList.remove('on')); b.classList.add('on'); fcFilter=b.dataset.f; drawFc(); });
+drawFc();
+
+/* ---------- 19 essays ---------- */
+$('#essayBox').innerHTML = ESS.length ? ESS.map(e=>`<details class="q"><summary>${esc(e.head)}</summary><div class="body md">${md(e.body)}</div></details>`).join('') : '<div class="note">擬答尚未載入。</div>';
+let tmr=null;
+$('#timerBtn').onclick=()=>{ if(tmr){ clearInterval(tmr); tmr=null; $('#timerBtn').textContent='開始 5 分鐘'; $('#timerOut').textContent=''; return; }
+  let s=300; $('#timerBtn').textContent='停止'; const tick=()=>{ $('#timerOut').textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`; if(s--<=0){ clearInterval(tmr); tmr=null; $('#timerBtn').textContent='開始 5 分鐘'; $('#timerOut').textContent='時間到，打開擬答對照'; } }; tick(); tmr=setInterval(tick,1000); };
+
+/* ---------- 20 quiz ---------- */
+const QZ=[
+ {q:'Faulkner 成熟死亡概念的四要素不包括？',o:['不可逆','普遍','因果','可預測'],a:3},
+ {q:'PTSD 的症狀需持續多久才成立？',o:['3 天','1 週','1 個月以上','6 個月以上'],a:2},
+ {q:'Worden 的哀傷理論主張哀傷是？',o:['被動經歷的階段','主動完成的任務','需要切斷關係','只靠時間療癒'],a:1},
+ {q:'「在失落導向與復原導向間來回」是哪個模式？',o:['繼續連結','雙軌擺盪','意義重建','團體遺族'],a:1},
+ {q:'EMDR 在講義中的選擇題，療效已獲支持的是？',o:['insomnia','generalized anxiety disorder','somatic symptom disorder','posttraumatic stress disorder'],a:3}
+];
+$('#quiz').innerHTML = QZ.map((x,i)=>`<div style="margin-bottom:10px"><b style="font-size:14px">${i+1}. ${x.q}</b>${x.o.map((o,j)=>`<button class="opt" data-q="${i}" data-j="${j}">${o}</button>`).join('')}</div>`).join('');
+$$('.opt').forEach(b=>b.onclick=()=>{ const q=QZ[+b.dataset.q]; $$(`.opt[data-q="${b.dataset.q}"]`).forEach(x=>x.disabled=true); b.classList.add(+b.dataset.j===q.a?'ok':'no'); if(+b.dataset.j!==q.a) $(`.opt[data-q="${b.dataset.q}"][data-j="${q.a}"]`).classList.add('ok'); });
+
+/* ---------- start ---------- */
+const h=parseInt(location.hash.slice(1)); go(h>=1&&h<=slides.length?h-1:store.get('cur',0));
+</script>
+</body>
+</html>
